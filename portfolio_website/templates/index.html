@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to My Portfolio</h1>
+            <p class="hero-subtitle">Full-Stack Developer | Python Enthusiast | Web Designer</p>
+            <p class="hero-description">
+                Hi! I'm a passionate developer with expertise in building modern web applications using Python, Flask, 
+                and JavaScript. I love creating elegant solutions to complex problems and continuously learning new technologies.
+            </p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('portfolio') }}" class="btn btn-primary">View My Work</a>
+                <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="skills">
+    <div class="container">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Backend Development</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>REST APIs</li>
+                    <li>Database Design</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Responsive Design</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Tools & Technologies</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>SQLite/PostgreSQL</li>
+                    <li>Docker</li>
+                    <li>VS Code</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Problem Solving</li>
+                    <li>Team Collaboration</li>
+                    <li>Project Management</li>
+                    <li>Communication</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="featured-projects">
+    <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">📱</div>
+                <h3>E-Commerce Platform</h3>
+                <p>A full-stack e-commerce application with shopping cart, payment integration, and admin dashboard.</p>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">SQLAlchemy</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-card">
+                <div class="project-image">🌤️</div>
+                <h3>Weather App</h3>
+                <p>Real-time weather application with location-based forecasts and API integration.</p>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">API</span>
+                <span class="tech-tag">Bootstrap</span>
+            </div>
+            <div class="project-card">
+                <div class="project-image">✅</div>
+                <h3>Task Manager</h3>
+                <p>Collaborative task management tool with user authentication and real-time updates.</p>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">CSS</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>Let's Work Together</h2>
+        <p>Interested in collaborating? Get in touch with me today!</p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Contact Me</a>
+    </div>
+</section>
+{% endblock %}
